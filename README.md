@@ -3,4 +3,4 @@
 
 これはモアイ好きによるwebサイト
 
-[moaimate.com](https://www.moaimate.com/)
+[moaimate.hiromoa1.com](https://moaimate.hiromoa1.com/)
